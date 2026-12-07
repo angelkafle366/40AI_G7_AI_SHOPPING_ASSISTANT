@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f9ff;
+    color: #172b4d;
+}
+
+:root {
+    --dark-blue: #102a56;
+    --navy: #173b70;
+    --blue: #3167d5;
+    --light-blue: #eaf1ff;
+    --white: #ffffff;
+    --grey: #75839c;
+}
