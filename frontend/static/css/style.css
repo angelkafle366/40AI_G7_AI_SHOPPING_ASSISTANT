@@ -1,3 +1,5 @@
+
+/* GENERAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -18,4 +20,35 @@ body {
     --light-blue: #eaf1ff;
     --white: #ffffff;
     --grey: #75839c;
+}
+
+/* NAVIGATION */
+
+navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    border-bottom: 1px solid #e8edfa;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--dark-blue);
+}
+
+.logo-icon {
+    background: var(--dark-blue);
+    color: white;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
 }
