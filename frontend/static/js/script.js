@@ -87,3 +87,62 @@ function getBotResponse(message) {
     }
 }
 
+// Send message
+chatForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const message = userInput.value.trim();
+
+    if (message === "") {
+        return;
+    }
+
+    addUserMessage(message);
+
+    userInput.value = "";
+
+    setTimeout(function() {
+
+        const response = getBotResponse(message);
+
+        addBotMessage(response);
+
+    }, 600);
+
+});
+
+// Suggested questions
+document.querySelectorAll(".suggestion").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const message = button.textContent.trim();
+
+        addUserMessage(message);
+
+        setTimeout(function() {
+
+            addBotMessage(getBotResponse(message));
+
+        }, 600);
+
+    });
+
+});
+
+// Start new chat
+newChat.addEventListener("click", function() {
+
+    chatMessages.innerHTML = `
+        <div class="bot-message">
+            <div class="message-avatar">k</div>
+
+            <div class="message-content">
+                <p>Hey there! Welcome back to KINZO! ✨</p>
+                <p>What would you like to discover today?</p>
+            </div>
+        </div>
+    `;
+
+});
