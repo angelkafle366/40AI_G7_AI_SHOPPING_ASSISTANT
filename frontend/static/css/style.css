@@ -53,3 +53,109 @@ navbar {
     border-radius: 12px;
 }
 
+dot {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #52627e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.nav-button {
+    text-decoration: none;
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 85px 10%;
+    min-height: 570px;
+    gap: 40px;
+    background: linear-gradient(120deg, #f5f8ff, #e9f0ff);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--blue);
+    background: #e3ebff;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 53px;
+    line-height: 1.2;
+    margin: 25px 0;
+    color: var(--dark-blue);
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-content p {
+    color: var(--grey);
+    line-height: 1.8;
+    font-size: 15px;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-button,
+.secondary-button {
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.primary-button {
+    background: var(--blue);
+    color: white;
+}
+
+.secondary-button {
+    border: 1px solid #cbd7f1;
+    color: var(--dark-blue);
+    background: white;
+}
+
+.hero-note {
+    margin-top: 25px;
+    font-size: 11px;
+    color: var(--grey);
+}
